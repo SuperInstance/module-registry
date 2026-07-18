@@ -1,0 +1,10 @@
+name = "module-registry"
+main = "src/index.js"
+compatibility_date = "2025-01-01"
+
+[[kv_namespaces]]
+binding = "MODULES"
+id = "fa74091457ff464a8e6fd59704dd8859"
+
+[observability]
+enabled = true
